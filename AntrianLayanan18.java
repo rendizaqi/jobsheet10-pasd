@@ -14,19 +14,11 @@ public class AntrianLayanan18 {
     }
 
     public boolean isEmpty() {
-        if (size == 0) {
-            return true;
-        } else {
-            return false;
-        }
+        return size == 0;
     }
 
     public boolean isFull() {
-        if (size == max) {
-            return true;
-        } else {
-            return false;
-        }
+        return size == max;
     }
 
     public void tambahAntrian(Mahasiswa18 mhs) {
@@ -75,5 +67,14 @@ public class AntrianLayanan18 {
 
     public int getJumlahAntrian() {
         return size;
+    }
+
+    public void LihatAkhir() {
+        if (isEmpty()) {
+            System.out.println("Antrian kosong.");
+        } else {
+            System.out.print("Mahasiswa paling belakang: ");
+            data[rear].tampilkanData();
+        }
     }
 }
